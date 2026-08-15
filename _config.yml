@@ -1,7 +1,7 @@
 title: Clarkson Univeristy Autoware.ai Note 2026
 description: Documented notes for using Autoware.ai 1.14 on an AgileX Scout 2.0 UGV
 
-url: https://sean-willis.github.io/CU_Autoware.ai_Notes_2026
+url: https://swiIIis.github.io/CU_Autoware.ai_Notes_2026
 
 defaults:
   - scope:
@@ -16,4 +16,4 @@ nav_enabled: true
 enable_copy_code_button: true
 
 aux_links:
-  Clarkson Univeristy Autoware.ai Note 2026 Repository: https://sean-willis.github.io/CU_Autoware.ai_Notes_2026
+  Clarkson Univeristy Autoware.ai Note 2026 Repository: https://swiIIis.github.io/CU_Autoware.ai_Notes_2026
