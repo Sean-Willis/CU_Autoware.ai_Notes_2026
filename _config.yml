@@ -1,7 +1,19 @@
-title: "CU Autoware.ai Note 2026"
-description: "The documented notes of Clarkson University's investigation into using Autoware.ai 1.14 for an autonomously driving AgileX Scout 2.0 UGV. This repository is focused on the development and troubleshooting for future CU work. A professional final installation guide with conceptual explanation repository will be provided when finished."
-theme: just-the-docs
+title: Clarkson Univeristy Autoware.ai Note 2026
+description: Documented notes for using Autoware.ai 1.14 on an AgileX Scout 2.0 UGV
 
-url: "https://sean-willis.github.io"
-baseurl: "/CU_Autoware.ai_Notes_2026"
+url: https://sean-willis.github.io/CU_Autoware.ai_Notes_2026
 
+defaults:
+  - scope:
+      path: "docs" # an empty string here means all files in the project
+      type: "pages"
+    values:
+      layout: "default"
+
+
+nav_enabled: true
+
+enable_copy_code_button: true
+
+aux_links:
+  Clarkson Univeristy Autoware.ai Note 2026 Repository: https://sean-willis.github.io/CU_Autoware.ai_Notes_2026
